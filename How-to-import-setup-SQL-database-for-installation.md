@@ -1,6 +1,6 @@
 # **How to import SQL database for installation?**
 
-** Don't forget to download: freets3v2.sql - SAVE IT ON DESKTOP! **
+**Don't forget to download: freets3v2.sql - SAVE IT ON DESKTOP!**
 
 You need to do this of step by step: (There will be pictures!) - **BE NOTE: This is just example picture how it could looks!**
 
